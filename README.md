@@ -1,6 +1,6 @@
+
+
 # Matrix.js
-
-
 
 
 
@@ -33,7 +33,7 @@
 
 判斷 `obj1` 和 `obj2` 是否尺寸一樣。
 
-#### Matrix.isSameLength()
+#### Matrix.isSameLength(matrixObj, arrayObj)
 
 判斷 是否總長度一樣，即面積一樣。
 
@@ -236,4 +236,3 @@
 ### Constructor
 
 #### new MatrixSize(height, width)
-
